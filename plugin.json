@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "game-merch-universal",
+  "version": "3.0.0",
+  "description": "Platform-agnostic, multi-language Game official merchandise material processing workflow. Supports any user-specified source platform or local asset folder and outputs standardized JSON/CSV catalogues and lossless crops. Includes attachment sequence, crop provenance, cross-region candidate and translation checks, with separate role review export.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Game Merch Intake (Universal)",
+        "shortDescription": "Process collected Game merch materials from any platform or language into structured JSON/CSV and crops.",
+        "category": "Productivity",
+        "defaultPrompt": "Identify the game, build a visual reference library from reliable sources, request a reference site if needed, then catalogue the merchandise and flag unresolved matches."
+      }
+    }
+  }
+}
